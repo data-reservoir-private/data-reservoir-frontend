@@ -2,8 +2,8 @@ import pluginNext from '@next/eslint-plugin-next';
 import eslint from '@eslint/js';
 import unusedImports from "eslint-plugin-unused-imports";
 import nextVitals from 'eslint-config-next/core-web-vitals';
-import { defineConfig, globalIgnores } from 'eslint/config'
-
+import { defineConfig, globalIgnores } from 'eslint/config';
+import clerkNext from '@clerk/eslint-plugin/next';
 
 const eslintConfig = defineConfig([
   ...nextVitals,
@@ -46,7 +46,19 @@ const eslintConfig = defineConfig([
       "no-var": "error",
       "prefer-const": "warn",
     },
-  }
+  },
+  {
+    plugins: { '@clerk/next': clerkNext },
+    rules: {
+      '@clerk/next/require-auth-protection': [
+        'error',
+        {
+          protected: ['src/app/(auth)/**'],
+          public: ['src/app/login/**', 'src/app/sign-up/**'],
+        },
+      ],
+    },
+  },
 ])
 
 /** @type {import('eslint').Linter.Config[]} */

@@ -50,6 +50,7 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
+    "@clerk/eslint-plugin": "^0.2.0",
     "@clerk/testing": "^2.2.52",
     "@eslint/js": "^10.0.1",
     "@next/eslint-plugin-next": "16.4.3",
@@ -62,6 +63,7 @@
     "eslint": "10.12.0",
     "eslint-config-next": "16.4.3",
     "eslint-plugin-unused-imports": "^4.4.1",
+    "jiti": "^2.7.0",
     "typescript": "^7.0.2",
     "typescript-eslint": "^8.72.1"
   }

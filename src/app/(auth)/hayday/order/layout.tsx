@@ -26,7 +26,7 @@ export default function HaydayOrderLayout(props: LayoutProps<'/hayday/order'>) {
         {props.valuable}
       </Section>
 
-      <Section name='Composition' variant='h6' caption='Essentials used inside the order. Smaller-sized number is amount used to make another essential'>
+      <Section name='Composition' variant='h6' caption='Essentials used inside the order. Large number is combination of two smaller numbers, which are quantity used for order and quantity to produce another essential.'>
         {props.composition}
       </Section>
 

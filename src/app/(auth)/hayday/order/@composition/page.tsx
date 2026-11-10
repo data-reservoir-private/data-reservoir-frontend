@@ -26,16 +26,17 @@ export default async function CompositionPage() {
     <Box className='flex flex-col gap-3'>
       <Grid container gap='.25rem' columns={10} justifyContent={'space-evenly'}>
         {
-          data.map(product => (
+          data.sort((a, b) => (b.quantity + b.additionalQuantity) - (a.quantity + a.additionalQuantity)).map(product => (
             <Link passHref href={`/hayday/product/${product.id}`} key={product.id} title={product.name} prefetch={false}>
               <ButtonBase type='button'>
                 <Paper className='flex flex-col min-h-30'>
                   <Box className='w-15 h-15 relative bg-background-default p-1'><SimpleImage src={product.image} alt={product.name} /></Box>
                   <Box className='flex flex-col items-center justify-center gap-0.5 h-full grow'>
-                    <Typography variant='body1' className='font-bold'>{product.quantity}</Typography>
+                    <Typography variant='body1' className='font-bold'>{product.quantity + product.additionalQuantity}</Typography>
+                    <Typography variant='subtitle2' className='text-xs'>{product.quantity} </Typography>
                     {
                       product.additionalQuantity > 0 && (
-                        <Typography variant='subtitle2' className='text-xs'>+{product.additionalQuantity}</Typography>
+                        <Typography variant='subtitle2' className='text-xs'>{product.additionalQuantity}</Typography>
                       )
                     }
                   </Box>
