@@ -35,9 +35,11 @@ export default async function ValuableOrder() {
               <Typography variant="body2" className="font-bold">
                 {v.clientName}
               </Typography>
-              <Typography variant="subtitle2" className="text-xs">
-                {dayjs(v.dateAccepted).format("YYYY-MM-DD HH:mm:ss")}
-              </Typography>
+              <Box>
+                <Typography variant="subtitle2" className="text-xs">
+                  {dayjs(v.dateAccepted).format("YYYY-MM-DD HH:mm:ss")}
+                </Typography>
+              </Box>
             </Box>
             <Box className="flex gap-3 justify-between items-center">
               <Box className="flex gap-1 items-center font-bold">
