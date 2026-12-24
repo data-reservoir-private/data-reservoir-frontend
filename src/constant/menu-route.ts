@@ -10,11 +10,12 @@ import { Route } from 'next';
 import { BiSolidLeaf } from "react-icons/bi";
 import { PiBarnFill } from "react-icons/pi";
 import { FaCookieBite } from "react-icons/fa";
+import { GiTriquetra } from "react-icons/gi";
 
 export type ROUTE =
   "dashboard" | "transjakarta" | "hayday" |
   "the-sims" | "pizza-frenzy" | "farm-frenzy" | "element" |
-  "nasi-goreng" | "seasons" | "cygnus" | "transaction" |
+  "nasi-goreng" | "seasons" | "cygnus" | "chasm" | "transaction" |
   "docs" | "export";
 
 export type ROUTE_TYPE = {
@@ -76,6 +77,13 @@ export const ROUTES: ROUTE_TYPE[][] = [
       name: 'Cygnus',
       icon: GiPolarStar,
       link: '/cygnus'
+    },
+    {
+      id: 'chasm',
+      name: 'Chasm',
+      icon: GiTriquetra,
+      link: '/chasm',
+      new: true
     },
     {
       id: 'element',
