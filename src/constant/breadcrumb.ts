@@ -480,6 +480,24 @@ export const BREADCRUMBS = Object.freeze({
     { label: "Cygnus Crop", link: '/cygnus/crop' }
   ] satisfies IBreadcrumb[],
 
+  // Chasm
+  'chasm-cooking': [
+    { label: "Chasm", link: '/chasm' },
+    { label: "Chasm Cooking" }
+  ] satisfies IBreadcrumb[],
+  'chasm-cooking-detail': [
+    { label: "Chasm", link: '/chasm' },
+    { label: "Chasm Cooking", link: '/chasm/cooking' }
+  ] satisfies IBreadcrumb[],
+  'chasm-ingredient': [
+    { label: "Chasm", link: '/chasm' },
+    { label: "Chasm Ingredient" }
+  ] satisfies IBreadcrumb[],
+  'chasm-ingredient-detail': [
+    { label: "Chasm", link: '/chasm' },
+    { label: "Chasm Ingredient", link: '/chasm/ingredient' }
+  ] satisfies IBreadcrumb[],
+
   'transaction-breakdown': [
     { label: "Transaction", link: '/transaction' },
     { label: "Breakdown" }

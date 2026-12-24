@@ -11,6 +11,7 @@ export const API_ROUTE = Object.freeze({
     NASI_GORENG: '/master/dashboard/nasi_goreng',
     SEASONS: '/master/dashboard/seasons',
     CYGNUS: '/master/dashboard/cygnus',
+    CHASM: '/master/dashboard/chasm',
     TRANSACTION: '/master/dashboard/transaction',
     TRANSJAKARTA: '/master/dashboard/transjakarta',
   },
@@ -265,6 +266,16 @@ export const API_ROUTE = Object.freeze({
       BASE: '/cygnus/node',
       ID: (id: string) => `/cygnus/node/${id}`
     }
+  },
+  CHASM: {
+    COOKING: {
+      BASE: '/chasm/cooking',
+      ID: (id: string) => `/chasm/cooking/${id}`
+    },
+    INGREDIENT: {
+      BASE: '/chasm/ingredient',
+      ID: (id: string) => `/chasm/ingredient/${id}`
+    },
   },
   TRANSACTION: {
     ANNUAL: '/transaction/annual',

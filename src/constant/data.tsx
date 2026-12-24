@@ -701,6 +701,33 @@ export const DATASETS_AVAILABLE = Object.freeze(({
       }
     ]
   } as IData,
+  'chasm': {
+    name: 'Chasm',
+    categories: [
+      {
+        id: 'cooking',
+        name: 'Cooking',
+        description: '',
+        image: '/image/quick_link/ch_cooking.png',
+        link: '/chasm/cooking',
+        export: {
+          exportType: ALL_EXPORTS_COMPLETE,
+          route: API_ROUTE.CHASM.COOKING.BASE
+        }
+      },
+      {
+        id: 'ingredient',
+        name: 'Ingredient',
+        description: '',
+        image: '/image/quick_link/ch_ingredient.png',
+        link: '/chasm/ingredient',
+        export: {
+          exportType: ALL_EXPORTS_COMPLETE,
+          route: API_ROUTE.CHASM.INGREDIENT.BASE
+        }
+      }
+    ]
+  } as IData,
   'transaction': {
     name: 'Transaction',
     categories: [
